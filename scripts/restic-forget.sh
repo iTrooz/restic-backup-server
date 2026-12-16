@@ -14,4 +14,5 @@ restic forget \
     --keep-daily "${KEEP_DAILY:-3}" \
     --keep-weekly "${KEEP_WEEKLY:-4}" \
     --keep-monthly "${KEEP_MONTHLY:-2}" \
+    --group-by paths \
     --prune
