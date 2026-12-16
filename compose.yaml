@@ -1,5 +1,6 @@
 services:
   volumes-backup:
+    hostname: restic-backup
     container_name: restic-backup
     image: ghcr.io/itrooz/restic-backup-server:latest
     restart: unless-stopped
