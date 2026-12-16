@@ -6,6 +6,11 @@ services:
       - AWS_SECRET_ACCESS_KEY=access_password
       - RESTIC_PASSWORD=encryption_password
 
+      # Retention (optional, defaults shown)
+      - KEEP_DAILY=3
+      - KEEP_WEEKLY=4
+      - KEEP_MONTHLY=2
+
       # What containers to backup
       - POSTGRES_CONTAINERS=example-postgres
       - MARIADB_CONTAINERS=example-mariadb

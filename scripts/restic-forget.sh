@@ -10,4 +10,8 @@ on_exit() {
     fi
 }
 
-restic forget --keep-daily 3 --keep-weekly 4 --keep-monthly 2 --prune
+restic forget \
+    --keep-daily "${KEEP_DAILY:-3}" \
+    --keep-weekly "${KEEP_WEEKLY:-4}" \
+    --keep-monthly "${KEEP_MONTHLY:-2}" \
+    --prune
